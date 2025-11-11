@@ -1,8 +1,8 @@
-# @555x402/agg
+# x402-agg
 
 > Solana payment aggregation SDK with intelligent facilitator routing and instant USDC settlement
 
-[![npm version](https://img.shields.io/npm/v/@555x402/agg.svg)](https://www.npmjs.com/package/@555x402/agg)
+[![npm version](https://img.shields.io/npm/v/x402-agg.svg)](https://www.npmjs.com/package/x402-agg)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 
 ## Overview
@@ -22,11 +22,11 @@ The AGG (Aggregator) SDK enables developers to accept Solana payments through a 
 ## Installation
 
 ```bash
-npm install @555x402/agg
+npm install x402-agg
 # or
-pnpm add @555x402/agg
+pnpm add x402-agg
 # or
-yarn add @555x402/agg
+yarn add x402-agg
 ```
 
 ## Quick Start
@@ -34,7 +34,7 @@ yarn add @555x402/agg
 ### Basic Usage
 
 ```typescript
-import { AggClient } from '@555x402/agg';
+import { AggClient } from 'x402-agg';
 
 const client = new AggClient(
   'your-api-key',
@@ -58,7 +58,7 @@ console.log('Payment settled:', result.id);
 
 ```typescript
 import express from 'express';
-import { AggClient } from '@555x402/agg';
+import { AggClient } from 'x402-agg';
 import { PublicKey } from '@solana/web3.js';
 
 const app = express();
@@ -95,7 +95,7 @@ app.listen(3000);
 
 ```typescript
 // app/api/protected/route.ts
-import { AggClient } from '@555x402/agg';
+import { AggClient } from 'x402-agg';
 import { PublicKey } from '@solana/web3.js';
 import { NextRequest, NextResponse } from 'next/server';
 
@@ -381,7 +381,7 @@ const usd = microUsdcToUsd(2500000);      // 2.5
 ### 1. Pay-Per-Request API
 
 ```typescript
-import { AggClient } from '@555x402/agg';
+import { AggClient } from 'x402-agg';
 import { PublicKey } from '@solana/web3.js';
 
 const agg = new AggClient(process.env.AGG_API_KEY!);
@@ -611,7 +611,7 @@ npm test
 Set up a test recipient wallet and API key:
 
 ```typescript
-import { AggClient } from '@555x402/agg';
+import { AggClient } from 'x402-agg';
 
 describe('AGG Integration', () => {
   const client = new AggClient(
