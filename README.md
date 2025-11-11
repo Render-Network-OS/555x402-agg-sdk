@@ -13,7 +13,7 @@ The AGG (Aggregator) SDK enables developers to accept Solana payments through a 
 
 - ✅ **Intelligent Routing**: Automatically selects best facilitator (PayAI, Conduit, Internal)
 - ✅ **Instant Settlement**: Sub-second transaction confirmation on Solana
-- ✅ **Low Fees**: 0.5-1% facilitator fees + minimal gas
+- ✅ **Low Fees**: 0.5-1% facilitator fees + gasless
 - ✅ **Webhook Notifications**: HMAC-signed callbacks for payment status
 - ✅ **TypeScript**: Full type safety with comprehensive type definitions
 - ✅ **Framework Agnostic**: Works with Next.js, Express, Fastify, vanilla Node
