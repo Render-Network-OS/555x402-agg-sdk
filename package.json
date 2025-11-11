@@ -1,14 +1,41 @@
 {
   "name": "@555x402/agg",
   "version": "0.1.0",
+  "description": "Solana payment aggregation SDK with intelligent facilitator routing and instant USDC settlement",
   "type": "module",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
     "build": "tsc -p tsconfig.json",
+    "prepublishOnly": "npm run build",
     "pack:dry": "npm pack",
     "publish:dry": "npm publish --dry-run"
   },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Render-Network-OS/555x402-agg-sdk.git"
+  },
+  "keywords": [
+    "solana",
+    "payments",
+    "x402",
+    "usdc",
+    "aggregator",
+    "facilitator",
+    "crypto",
+    "web3"
+  ],
+  "author": "Render Network OS",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/Render-Network-OS/555x402-agg-sdk/issues"
+  },
+  "homepage": "https://github.com/Render-Network-OS/555x402-agg-sdk#readme",
   "dependencies": {
     "@solana/web3.js": "^1.95.3",
     "@solana/spl-token": "^0.4.7",
@@ -16,6 +43,9 @@
   },
   "devDependencies": {
     "typescript": "^5.6.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
   }
 }
 
