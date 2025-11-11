@@ -1,0 +1,11 @@
+# Code owners for automatic review assignment
+
+# Global owners (all files)
+*       @rndrntwrk
+
+# Source code
+/src/   @rndrntwrk
+
+# Infrastructure and CI
+/.github/workflows/  @rndrntwrk
+/Dockerfile          @rndrntwrk
