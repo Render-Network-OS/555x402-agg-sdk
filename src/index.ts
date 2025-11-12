@@ -42,3 +42,5 @@ export function createAggDevnetClient(apiKey: string) {
 }
 
 export { verifyWebhookSignature } from "./webhook";
+export { buildPaymentHeader, buildPaymentHeaderFromWallet } from "./client";
+export type { BuildPaymentHeaderParams } from "./client";
